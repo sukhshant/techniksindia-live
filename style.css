@@ -41,7 +41,7 @@ address { font-style: normal; display: grid; grid-template-columns: 1fr 1fr; gap
 dl { display: grid; grid-template-columns: auto 1fr; gap: 0 24px; } dd { margin: 0; }
 address a { text-decoration: none; } address a:hover { color: var(--gold); text-decoration: underline; text-underline-offset: .2em; } .welcome { text-align: center; margin: 36px 0 20px; font-size: 1.1875rem; }
 iframe { display: block; width: 100%; height: clamp(360px, 38vw, 500px); border: 0; border-radius: var(--r); background: #e9eaec; }
-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 36px; padding: 12px max(var(--gut), calc((100vw - 1160px) / 2)) 36px; font-size: .9375rem; color: var(--silver); } footer a { color: #fff; text-underline-offset: .2em; } footer a:hover { color: var(--gold); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 36px; padding: 12px max(var(--gut), calc((100vw - 1160px) / 2)) 36px; font-size: .9375rem; color: var(--silver); }
 
 @media (max-width: 1120px) { .points { display: grid; grid-template-columns: repeat(2, max-content); gap: 16px 48px; } }
 @media (max-width: 960px) {
